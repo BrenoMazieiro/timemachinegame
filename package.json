@@ -1,0 +1,15 @@
+{
+  "name": "timemachine",
+  "version": "0.1.0",
+  "description": "A text-based civilization advancement game where you teach AI-powered ancient Roman villagers modern concepts",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.3",
+    "vite": "^5.0.12"
+  }
+}
